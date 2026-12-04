@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CIVIQ AI — Personal Digital Wakeel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand"><span class="brand-mark">C</span><span>CIVIQ <em>AI</em></span></div>
+        <div class="profile-card"><div class="avatar">M</div><div><strong>Namaste, Mayur</strong><span>Personal workspace</span></div><button class="more" aria-label="More options">•••</button></div>
+        <nav>
+          <p class="nav-label">Workspace</p>
+          <button class="nav-item active"><span>✦</span> Ask CIVIQ</button>
+          <button class="nav-item"><span>▣</span> Document scanner</button>
+          <button class="nav-item"><span>◉</span> Voice help</button>
+          <p class="nav-label second">Your activity</p>
+          <button class="nav-item"><span>⌁</span> Recent checks</button>
+          <button class="nav-item"><span>♡</span> Saved advice</button>
+        </nav>
+        <div class="sidebar-bottom"><div class="language"><span>अ</span><div><strong>Hindi + English</strong><small>Change language</small></div><span>⌄</span></div><button class="help"><span>?</span> How CIVIQ works</button></div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar"><div class="mobile-brand">CIVIQ <em>AI</em></div><div class="status"><span class="status-dot"></span> AI is online <button class="bell">♧</button><div class="mini-avatar">M</div></div></header>
+        <section class="hero">
+          <div class="eyebrow"><span></span> Your personal digital wakeel</div>
+          <h1>Samajhna mushkil hai?<br /><i>CIVIQ ko poochho.</i></h1>
+          <p class="hero-copy">Bank, insurance aur sarkari documents ko simple Hindi mein samjho. Koi sawaal chhota nahi hai.</p>
+          <div class="ask-box"><textarea id="question" rows="2" placeholder="Jaise: Is loan agreement mein koi hidden charge hai?"></textarea><div class="ask-actions"><span class="hint">Hindi, Hinglish ya English mein poochhein</span><div><button class="mic" id="micBtn" aria-label="Use voice">◉</button><button class="send" id="askBtn">Poochho <span>↗</span></button></div></div></div>
+          <div class="quick-prompts"><span>Try asking</span><button>PM Kisan ke liye eligible hoon?</button><button>Is policy mein kya cover hai?</button><button>Bank ne 15% byaj kyun maanga?</button></div>
+        </section>
+
+        <section class="tools-section"><div class="section-heading"><div><p class="eyebrow muted"><span></span> Start here</p><h2>Aapko kis cheez mein madad chahiye?</h2></div><a href="#">View all <span>→</span></a></div><div class="tool-grid"><button class="tool-card document"><span class="tool-icon">▤</span><span class="tool-title">Document samjho</span><span class="tool-description">PDF ya photo upload karke hidden rules dhoondhein.</span><span class="tool-link">Scan a document <b>→</b></span></button><button class="tool-card voice"><span class="tool-icon">◉</span><span class="tool-title">Gaaon ki voice help</span><span class="tool-description">Apni bhasha mein sawaal bolkar jawab paayein.</span><span class="tool-link">Start voice call <b>→</b></span></button><button class="tool-card schemes"><span class="tool-icon">✣</span><span class="tool-title">Sarkari yojana</span><span class="tool-description">Apne liye sahi scheme aur benefits check karein.</span><span class="tool-link">Explore schemes <b>→</b></span></button></div></section>
+
+        <section class="bottom-grid"><div class="recent-panel"><div class="panel-heading"><div><p class="eyebrow muted"><span></span> Your activity</p><h2>Recent checks</h2></div><a href="#">See all</a></div><div class="activity"><div class="activity-icon yellow">▤</div><div class="activity-copy"><strong>Insurance policy — red flags</strong><span>2 hours ago · 3 points found</span></div><span class="risk medium">Review</span><span class="arrow">→</span></div><div class="activity"><div class="activity-icon blue">✦</div><div class="activity-copy"><strong>PM Kisan eligibility</strong><span>Yesterday · Answered in Hindi</span></div><span class="risk safe">Clear</span><span class="arrow">→</span></div></div><div class="tip-card"><span class="tip-icon">✦</span><p class="eyebrow">CIVIQ tip</p><h3>Kisi bhi document ko sign karne se pehle, uski shartein samajhna aapka haq hai.</h3><a href="#">Learn more <span>→</span></a></div></section>
+        <footer>Built for everyone, everywhere <span>·</span> <a href="#">Privacy</a> <a href="#">Help</a></footer>
+      </main>
+    </div>
+    <div class="toast" id="toast">Aapka sawaal CIVIQ tak pahunch gaya.</div>
+    <script src="app.js"></script>
+  </body>
+</html>
